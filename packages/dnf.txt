@@ -1,0 +1,48 @@
+# Editor, terminal, shell
+neovim
+tmux
+bash-completion
+konsole
+ripgrep
+wl-clipboard
+tree
+unzip
+glow
+entr
+
+# Development
+git
+gh
+gcc-c++
+gdb
+valgrind
+libasan
+libubsan
+cmake
+make
+vcpkg
+cloc
+ShellCheck
+nodejs
+npm
+python3-pip
+conda
+java-21-openjdk-devel
+ruby
+qemu-system-riscv
+minicom
+wireshark
+
+# Fonts (Nimbus Mono PS is the Konsole font)
+urw-base35-nimbus-mono-ps-fonts
+google-noto-color-emoji-fonts
+
+# Desktop apps
+okular
+calibre
+pinta
+vlc
+yt-dlp
+feh
+fastfetch
+plasma-workspace-wallpapers

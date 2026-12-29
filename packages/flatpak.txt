@@ -1,0 +1,7 @@
+# Flathub apps
+com.google.Chrome
+com.pokemmo.PokeMMO
+com.spotify.Client
+com.valvesoftware.Steam
+md.obsidian.Obsidian
+net.ankiweb.Anki

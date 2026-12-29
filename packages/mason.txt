@@ -1,0 +1,6 @@
+# Language servers installed through :Mason
+clangd
+lua-language-server
+jdtls
+ruff
+bash-language-server

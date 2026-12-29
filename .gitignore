@@ -1,0 +1,14 @@
+# Editor state
+Session.vim
+.nvimlog
+*.bak
+*.swp
+
+# Never commit credentials
+.env*
+hosts.yml
+*.pem
+*.key
+id_*
+*token*
+*cookie*
