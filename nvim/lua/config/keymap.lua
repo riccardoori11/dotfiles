@@ -35,7 +35,7 @@ keymap({ "n", "v" }, "<leader>k", "g_", { desc = "End of line" })
 keymap({ "n", "v" }, "<leader>q", "^", { desc = "Start of line" })
 keymap({ "n", "v" }, "<leader>s", ":source<CR>", { desc = "Source file or selection" })
 keymap({ "n", "v" }, "<leader>o", "o<Esc>", { desc = "Open line below" })
-keymap({ "n", "v" }, "<leader><CR>", "<del>", { desc = "Delete character" })
+keymap({ "i", "n", "v" }, "<leader><CR>", "<del>", { desc = "Delete character" })
 keymap({ "n", "v" }, "<leader>u", "i/**/", { desc = "Insert block comment" })
 keymap("n", "<leader>r", "<cmd>e!<CR>", { desc = "Reload file, discarding changes" })
 
