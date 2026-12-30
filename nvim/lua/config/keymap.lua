@@ -29,6 +29,9 @@ end, { nargs = 1, desc = "Find the first occurrence of text in the file", force 
 -- User commands must start with a capital letter; allow typing :first as well.
 vim.cmd([[cnoreabbrev <expr> first getcmdtype() == ':' && getcmdline() ==# 'first' && getcmdpos() == 6 ? 'First' : 'first']])
 
+-- :W saves like :w (otherwise it is short for :WhichKey and opens the menu)
+vim.cmd("command! -bang -nargs=* -complete=file W w<bang> <args>")
+
 -- Editing
 keymap({ "n", "v" }, "<leader>y", '"+y', { desc = "Yank to system clipboard" })
 keymap({ "n", "v" }, "<leader>k", "g_", { desc = "End of line" })
