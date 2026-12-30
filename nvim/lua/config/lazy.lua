@@ -24,7 +24,7 @@ require("lazy").setup({
 		  { import = "config.plugins" },
   },
   -- automatically check for plugin updates
-  checker = { enabled = true },
+  checker = { enabled = true, notify = false }, -- see :Lazy for updates
 })
 
 
