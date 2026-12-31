@@ -12,6 +12,7 @@ return {
     local cmp = require("cmp")
 
     cmp.setup({
+      preselect = cmp.PreselectMode.None, -- so the first Tab always takes the first suggestion
       snippet = {
         expand = function(args) vim.fn["vsnip#anonymous"](args.body) end,
       },
@@ -19,6 +20,13 @@ return {
         -- Not <C-i>: terminals send the same key for it and Tab.
         ["<C-Space>"] = cmp.mapping.complete(),
         ["<CR>"] = cmp.mapping.confirm({ select = true }),
+        -- Go down / up the list. Without a list, they work as normal keys.
+        ["<Tab>"] = function(fallback)
+          if cmp.visible() then cmp.select_next_item() else fallback() end
+        end,
+        ["<S-Tab>"] = function(fallback)
+          if cmp.visible() then cmp.select_prev_item() else fallback() end
+        end,
       }),
       -- The second group is only used when the first has no matches.
       sources = cmp.config.sources({
