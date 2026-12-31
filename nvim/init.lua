@@ -2,7 +2,7 @@ require("config.options")
 require("config.keymap")
 require("config.lazy")
 
--- Transparent background
+-- Transparent background (must run after the colorscheme is loaded)
 vim.cmd([[
   highlight Normal guibg=none ctermbg=none
   highlight NonText guibg=none ctermbg=none
