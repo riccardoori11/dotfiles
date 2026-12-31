@@ -39,6 +39,17 @@ if [[ ! -x "$HOME/.local/bin/mtxsave" ]]; then
     rm -r "$tmp"
 fi
 
+step "pc, which the tmux status bar uses"
+if [[ ! -x "$HOME/.local/bin/pc" ]]; then
+    # Keep this folder: "pc update" builds from it.
+    pc="$HOME/tools"
+    { [[ -d "$pc/.git" ]] || git clone https://github.com/riccardoori11/pc.git "$pc"; } &&
+        cmake -S "$pc" -B "$pc/build" &&
+        cmake --build "$pc/build" --parallel "$(nproc)" &&
+        cmake --install "$pc/build" --prefix "$HOME/.local" ||
+        warnings+=("pc did not install: see https://github.com/riccardoori11/pc")
+fi
+
 step "Config files"
 "$repo/install.sh"
 
