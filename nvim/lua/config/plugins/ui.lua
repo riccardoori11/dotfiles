@@ -5,7 +5,7 @@ return {
     event = "VeryLazy",
     opts = {
       options = {
-        theme = "tokyonight",
+        theme = "auto",
         icons_enabled = false,
         section_separators = "",
         component_separators = "|",
