@@ -4,6 +4,7 @@ tmux
 bash-completion
 konsole
 ripgrep
+tree-sitter-cli
 wl-clipboard
 tree
 unzip
