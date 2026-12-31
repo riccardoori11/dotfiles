@@ -6,6 +6,7 @@ require("config.lazy")
 vim.cmd([[
   highlight Normal guibg=none ctermbg=none
   highlight NonText guibg=none ctermbg=none
+  highlight SignColumn guibg=none ctermbg=none
 ]])
 
 -- Auto-save markdown files when idle (for live preview with glow + entr)
