@@ -10,7 +10,7 @@ vim.cmd([[
   highlight NormalNC guibg=none ctermbg=none
   highlight NvimTreeNormal guibg=none ctermbg=none
   highlight NvimTreeNormalNC guibg=none ctermbg=none
-  highlight NvimTreeWinSeparator guibg=none ctermbg=none
+  highlight NvimTreeWinSeparator guifg=#2a2a2a guibg=none ctermbg=none
 ]])
 
 -- Auto-save markdown files when idle (for live preview with glow + entr)
